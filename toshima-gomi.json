@@ -2,7 +2,7 @@
   "meta": {
     "source": "さんあ～る",
     "sourceUrl": "https://manage.delight-system.com/threeR/web/init/toshimaku",
-    "fetchedAt": "2026-11-24",
+    "fetchedAt": "2026-12-17",
     "disclaimer": "非公式データ。さんあ～るの収集日カレンダーから、取得日時点の収集曜日と収集の無い日(年末年始など)を読み取ったものです。取得日より後の変更は反映されません。最新情報は豊島区公式サイトを参照。",
     "rules": {
       "deadlineNormal": "08:00",
@@ -18,7 +18,7 @@
       "metalCeramicGlass": "金属・陶器・ガラスごみ"
     }
   },
-  "closedDates": ["2026-12-31", "2027-01-01", "2027-01-02"],
+  "closedDates": ["2026-12-31", "2027-01-01", "2027-01-02", "2027-12-31"],
   "areas": [
     {
       "id": "ikebukuro-1-4",
